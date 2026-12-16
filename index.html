@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#100d0b" />
+  <title>3 Tahun Bersama — Sechan &amp; Tiara | 17 Desember 2023 – 2026</title>
+  <meta name="description" content="Website kenangan Anniversary ke-3 Sechan &amp; Tiara — merayakan tiga tahun kebersamaan sejak 17 Desember 2023." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="gate-locked">
+  <!-- Cinematic Opening Curtain (guarantees instant music autoplay on iOS/Android & Desktop) -->
+  <div class="welcome-gate" id="welcomeGate" role="dialog" aria-modal="true" aria-label="Pembuka website 3 Tahun Sechan &amp; Tiara">
+    <div class="gate-ambient" aria-hidden="true">
+      <div class="gate-orb gate-orb-gold"></div>
+      <div class="gate-orb gate-orb-rose"></div>
+    </div>
+    <div class="gate-card">
+      <div class="gate-avatar-ring">
+        <img src="assets/photos/photo-05.jpg" alt="Sechan dan Tiara" style="object-position: center 22%;" />
+      </div>
+      <span class="gate-kicker">17 Desember 2023 — 17 Desember 2026</span>
+      <h2 class="gate-title">
+        <span class="gate-script">Untuk Tiara, dari Sechan</span>
+        <span class="gate-main">3 Tahun Bersama</span>
+      </h2>
+      <p class="gate-desc">
+        Sebuah ruang kecil berisi kenangan, perjalanan, dan ucapan terima kasih untuk tiga tahun kita.
+      </p>
+      <button type="button" class="btn btn-gold gate-open-btn" id="openGateBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        <span>Buka Cerita &amp; Putar Lagu</span>
+      </button>
+      <span class="gate-song-note">♪ Kita Lewati Berdua — Overnight</span>
+    </div>
+  </div>
+
+  <!-- Subtle cinematic grain overlay & celebration canvas -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <canvas id="petalsCanvas" class="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- Minimal Sticky Glass Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="#beranda" class="brand-mark" aria-label="Beranda Sechan &amp; Tiara">
+        <span class="brand-initials">S <span class="brand-amp">&amp;</span> T</span>
+        <span class="brand-chapter">III</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#waktu-kita" class="nav-link">Waktu Kita</a>
+        <a href="#perjalanan" class="nav-link">Perjalanan</a>
+        <a href="#scrapbook" class="nav-link">Galeri</a>
+        <a href="#surat-cinta" class="nav-link">Surat Cinta</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="nav-music-btn" id="navMusicBtn" aria-label="Putar atau jeda musik">
+          <span class="eq-bars" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+          <span class="nav-music-label">Musik</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile dropdown nav -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#beranda" class="mobile-link">Beranda</a>
+      <a href="#waktu-kita" class="mobile-link">Waktu Kita</a>
+      <a href="#perjalanan" class="mobile-link">Perjalanan 3 Tahun</a>
+      <a href="#scrapbook" class="mobile-link">Galeri &amp; Scrapbook</a>
+      <a href="#surat-cinta" class="mobile-link">Surat Cinta</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         SECTION 1: CINEMATIC MODERN HERO (DARK VELVET + SCRAPBOOK TOUCH)
+         ============================================================ -->
+    <section class="hero-section" id="beranda">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="ambient-orb orb-gold"></div>
+        <div class="ambient-orb orb-rose"></div>
+        <div class="hero-letterbox-top"></div>
+        <div class="hero-letterbox-bottom"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow reveal">
+            <span class="eyebrow-dot"></span>
+            <span>17 Desember 2023 — 17 Desember 2026</span>
+            <span class="eyebrow-sep">•</span>
+            <span>Chapter III</span>
+          </div>
+
+          <h1 class="hero-title reveal delay-1">
+            <span class="title-script">Tiga Tahun</span>
+            <span class="title-names">Sechan <span class="amp-italic">&amp;</span> Tiara</span>
+          </h1>
+
+          <p class="hero-lead reveal delay-2">
+            Tiga tahun tawa, cerita kecil yang tak pernah membosankan, dan rasa tenang setiap kali pulang ke orang yang sama. Terima kasih sudah selalu memilih berjalan bersama.
+          </p>
+
+          <div class="hero-cta-group reveal delay-3">
+            <a href="#waktu-kita" class="btn btn-gold" id="heroStartBtn">
+              <span>Jelajahi Cerita Kita</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+            </a>
+            <a href="#surat-cinta" class="btn btn-glass">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Buka Surat Cinta</span>
+            </a>
+          </div>
+
+          <div class="hero-film-meta reveal delay-4">
+            <div class="meta-item">
+              <span class="meta-label">DIMULAI</span>
+              <span class="meta-value">17 . 12 . 2023</span>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-label">PERAYAAN</span>
+              <span class="meta-value">Anniversary ke-3</span>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-label">STATUS</span>
+              <span class="meta-value">Masih Saling Memilih</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cinematic Portrait Composition with Subtle Scrapbook Accent -->
+        <div class="hero-visual reveal delay-2">
+          <div class="hero-stage">
+            <div class="cine-frame" data-lightbox-index="0" role="button" tabindex="0" aria-label="Lihat foto utama Sechan &amp; Tiara">
+              <span class="frame-corner tl" aria-hidden="true"></span>
+              <span class="frame-corner tr" aria-hidden="true"></span>
+              <span class="frame-corner bl" aria-hidden="true"></span>
+              <span class="frame-corner br" aria-hidden="true"></span>
+              <div class="cine-caption-bar">
+                <span class="cine-code">● REC • 03 YRS</span>
+                <span class="cine-tag">17 Desember 2026</span>
+              </div>
+              <div class="cine-photo-wrap">
+                <img
+                  src="assets/photos/photo-05.jpg"
+                  alt="Potret Sechan dan Tiara tersenyum bersama dalam cahaya hangat"
+                  class="cine-photo"
+                  style="object-position: center 20%;"
+                />
+                <div class="cine-vignette"></div>
+              </div>
+            </div>
+
+            <!-- Tasteful Scrapbook Polaroid Overlay -->
+            <figure class="hero-polaroid-peek" data-lightbox-index="1" role="button" tabindex="0" aria-label="Lihat foto mirror selfie photobooth Sechan &amp; Tiara">
+              <span class="washi-tape tape-champagne" aria-hidden="true"></span>
+              <div class="peek-img-wrap">
+                <img
+                  src="assets/photos/photo-06.jpg"
+                  alt="Sechan merangkul Tiara di depan cermin photobooth bercahaya hangat"
+                  style="object-position: center 52%;"
+                />
+              </div>
+              <figcaption class="handwriting-note">3 tahun &amp; tetap favoritku ♥</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <a href="#waktu-kita" class="scroll-indicator" aria-label="Gulir ke bawah">
+        <span class="scroll-text">Gulir ke bawah</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: PENGHITUNG WAKTU BERSAMA (ROMANTIC CREAM EDITORIAL)
+         ============================================================ -->
+    <section class="counter-section section-light" id="waktu-kita">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Setiap Detik Yang Kita Lewati</span>
+          <h2 class="section-title">Menghitung Hari <em>Bersamamu</em></h2>
+          <p class="section-subtitle">
+            Dimulai dari tanggal <strong>17 Desember 2023</strong> — setiap jam dan menitnya adalah bukti bahwa kita terus tumbuh, bertahan, dan saling menjaga.
+          </p>
+        </div>
+
+        <!-- Milestone Status Banner -->
+        <div class="milestone-banner reveal delay-1" id="milestoneBanner">
+          <span class="milestone-sparkle" aria-hidden="true">✦</span>
+          <span id="milestoneMessage">Merayakan 3 Tahun Kebersamaan — 17 Desember 2026</span>
+          <span class="milestone-sparkle" aria-hidden="true">✦</span>
+        </div>
+
+        <!-- Live Time Grid -->
+        <div class="timer-grid reveal delay-2" aria-live="polite">
+          <div class="timer-card">
+            <span class="timer-num" id="tYears">03</span>
+            <span class="timer-label">Tahun</span>
+          </div>
+          <div class="timer-card">
+            <span class="timer-num" id="tMonths">00</span>
+            <span class="timer-label">Bulan</span>
+          </div>
+          <div class="timer-card">
+            <span class="timer-num" id="tDays">00</span>
+            <span class="timer-label">Hari</span>
+          </div>
+          <div class="timer-card">
+            <span class="timer-num" id="tHours">00</span>
+            <span class="timer-label">Jam</span>
+          </div>
+          <div class="timer-card">
+            <span class="timer-num" id="tMinutes">00</span>
+            <span class="timer-label">Menit</span>
+          </div>
+          <div class="timer-card accent-card">
+            <span class="timer-num" id="tSeconds">00</span>
+            <span class="timer-label">Detik</span>
+          </div>
+        </div>
+
+        <!-- Secondary Highlights Ribbon -->
+        <div class="stats-ribbon reveal delay-3">
+          <div class="stat-pill">
+            <span class="stat-big" id="totalDaysStat">1.095</span>
+            <span class="stat-desc">Total Hari Bersama</span>
+          </div>
+          <div class="stat-sep" aria-hidden="true"></div>
+          <div class="stat-pill">
+            <span class="stat-big" id="totalHoursStat">26.280</span>
+            <span class="stat-desc">Jam Penuh Cerita</span>
+          </div>
+          <div class="stat-sep" aria-hidden="true"></div>
+          <div class="stat-pill">
+            <span class="stat-big">1</span>
+            <span class="stat-desc">Rumah Terbaik: Kita Berdua</span>
+          </div>
+        </div>
+
+        <div class="celebrate-wrap reveal delay-3">
+          <button type="button" class="btn btn-rose-outline" id="celebrateBtn">
+            <span>Rayakan 3 Tahun Bersama</span>
+            <span class="btn-spark" aria-hidden="true">✦</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: TIMELINE PERJALANAN 3 TAHUN (CINEMATIC CHAPTERS)
+         ============================================================ -->
+    <section class="timeline-section section-dark" id="perjalanan">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker kicker-gold">Babak demi Babak</span>
+          <h2 class="section-title title-light">Perjalanan <em>3 Tahun</em> Kita</h2>
+          <p class="section-subtitle subtitle-light">
+            Bukan hanya tentang seberapa lama waktu berjalan, tapi tentang seberapa banyak versi terbaik diri kita yang lahir karena saling menemani.
+          </p>
+        </div>
+
+        <div class="timeline-track">
+          <div class="timeline-spine" aria-hidden="true"></div>
+
+          <!-- CHAPTER 1: TAHUN 1 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-node">
+              <span class="node-num">01</span>
+            </div>
+
+            <div class="timeline-media">
+              <div class="chapter-card-frame" data-lightbox-index="2" role="button" tabindex="0" aria-label="Buka foto Tahun Pertama Sechan &amp; Tiara">
+                <span class="washi-tape tape-dark-gold" aria-hidden="true"></span>
+                <div class="chapter-photo-box">
+                  <img
+                    src="assets/photos/photo-01.jpg"
+                    alt="Potret Sechan dan Tiara dalam bingkai hati kertas"
+                    style="object-position: center 50%;"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="chapter-photo-footer">
+                  <span class="handwriting-caption">berawal dari cerita &amp; luka sama ♥</span>
+                  <span class="frame-stamp">2023 — 2024</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-content">
+              <span class="chapter-pill">Tahun Pertama • 2023 – 2024</span>
+              <h3 class="chapter-heading">Awal yang Sederhana, Rasa yang Nyata</h3>
+              <p class="chapter-text">
+                Semuanya dimulai tanpa pernah kita rencanakan — hanya dari obrolan panjang dan saling bertukar cerita. Tanpa sadar, kita menemukan bahwa kisah masa lalu kita begitu mirip, bahkan menyimpan luka yang hampir sama. Dari perasaan saling dimengerti itulah, pelan-pelan kita mulai rutin bertukar kabar setiap hari dan sering call di malam hari. Sampai akhirnya pada 17 Desember 2023, obrolan larut malam itu tumbuh menjadi awal perjalanan kita bersama.
+              </p>
+              <blockquote class="chapter-quote">
+                “Berawal dari luka yang sama dan call di malam hari, lalu pelan-pelan berubah jadi tempat paling tenang untuk pulang.”
+              </blockquote>
+            </div>
+          </article>
+
+          <!-- CHAPTER 2: TAHUN 2 -->
+          <article class="timeline-item reverse reveal">
+            <div class="timeline-node">
+              <span class="node-num">02</span>
+            </div>
+
+            <div class="timeline-media">
+              <div class="chapter-collage">
+                <div class="chapter-card-frame" data-lightbox-index="3" role="button" tabindex="0" aria-label="Buka foto Tahun Kedua Sechan &amp; Tiara">
+                  <div class="chapter-photo-box">
+                    <img
+                      src="assets/photos/photo-03.jpg"
+                      alt="Mirror selfie Sechan dan Tiara dengan outfit hitam dan jeans serasi"
+                      style="object-position: center 48%;"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="chapter-photo-footer">
+                    <span class="handwriting-caption">tetap pulang ke orang yang sama ♥</span>
+                    <span class="frame-stamp">2024 — 2025</span>
+                  </div>
+                </div>
+
+                <!-- Mini Scrapbook Polaroid Sticker -->
+                <div class="mini-scrapbook-pin" data-lightbox-index="4" role="button" tabindex="0" aria-label="Buka foto selfie lucu Sechan &amp; Tiara">
+                  <span class="washi-tape tape-rose-sm" aria-hidden="true"></span>
+                  <img
+                    src="assets/photos/photo-04.jpg"
+                    alt="Selfie lucu Sechan dan Tiara dengan ekspresi ceria"
+                    style="object-position: center 28%;"
+                    loading="lazy"
+                  />
+                  <span class="mini-note">selalu bisa ketawa bareng</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-content">
+              <span class="chapter-pill">Tahun Kedua • 2024 – 2025</span>
+              <h3 class="chapter-heading">Melewati Badai, dan Tetap Pulang ke Orang yang Sama</h3>
+              <p class="chapter-text">
+                Perjalanan kita tidak selalu mudah. Di tengah tawa dan hari-hari manis, kita juga pernah melewati masa sulit — ada beberapa masalah yang sempat membuat kita lelah, menjauh, bahkan sempat berpisah dan berjalan sendiri-sendiri. Tapi justru dari jarak itu kita belajar hal paling jujur: sejauh apa pun sempat pergi, hati kita tetap mencari dan pulang ke orang yang sama. Kita memilih kembali bersama, memperbaiki yang kurang, dan menggenggam tangan satu sama lain lebih erat.
+              </p>
+              <blockquote class="chapter-quote">
+                “Kita pernah sempat terpisah oleh keadaan, tapi akhirnya selalu tahu ke mana hati ini harus pulang.”
+              </blockquote>
+            </div>
+          </article>
+
+          <!-- CHAPTER 3: TAHUN 3 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-node node-highlight">
+              <span class="node-num">03</span>
+            </div>
+
+            <div class="timeline-media">
+              <div class="chapter-card-frame frame-featured" data-lightbox-index="1" role="button" tabindex="0" aria-label="Buka foto Tahun Ketiga Sechan &amp; Tiara">
+                <span class="washi-tape tape-champagne-top" aria-hidden="true"></span>
+                <div class="chapter-photo-box">
+                  <img
+                    src="assets/photos/photo-06.jpg"
+                    alt="Sechan dan Tiara di depan cermin photobooth memegang hasil cetakan foto"
+                    style="object-position: center 54%;"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="chapter-photo-footer">
+                  <span class="handwriting-caption">3 tahun, tetap rumah terbaik ♥</span>
+                  <span class="frame-stamp">2025 — 2026</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-content">
+              <span class="chapter-pill pill-highlight">Tahun Ketiga • 2025 – 2026</span>
+              <h3 class="chapter-heading">Tiga Tahun, dan Semakin Pasti</h3>
+              <p class="chapter-text">
+                Setelah semua yang sudah kita lalui — dari call malam pertama, badai yang sempat memisahkan, hingga hari-hari penuh tawa seperti sekarang — akhirnya kita sampai juga di tahun ketiga pada 17 Desember 2026. Rasanya jauh lebih tenang, lebih dewasa, dan penuh rasa syukur. Apa pun yang menunggu di depan nanti, percayalah, semuanya akan tetap kita lewati berdua.
+              </p>
+              <blockquote class="chapter-quote">
+                “Ku tahu jalannya tak selalu mudah, tapi percayalah, semuanya akan tetap kita lewati berdua.”
+              </blockquote>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: GALERI INTERAKTIF (SCRAPBOOK + SINEMATIK SWITCH)
+         ============================================================ -->
+    <section class="gallery-section section-light" id="scrapbook" data-mode="scrapbook">
+      <div class="container">
+        <div class="gallery-top reveal">
+          <div class="section-header">
+            <span class="section-kicker" id="galleryKicker">Lembar Kenangan Kita</span>
+            <h2 class="section-title" id="galleryTitle">Scrapbook &amp; <em>Galeri</em> Momen</h2>
+            <p class="section-subtitle" id="gallerySubtitle">
+              Tujuh potongan kenangan yang selalu berhasil bikin senyum tiap kali dilihat ulang. Klik foto mana saja untuk melihat lebih dekat atau putar slideshow.
+            </p>
+          </div>
+
+          <div class="gallery-controls">
+            <div class="mode-switch" role="tablist" aria-label="Mode tampilan galeri">
+              <button type="button" class="mode-btn active" data-gallery-mode="scrapbook" role="tab" aria-selected="true">
+                Scrapbook
+              </button>
+              <button type="button" class="mode-btn" data-gallery-mode="cinematic" role="tab" aria-selected="false">
+                Sinematik
+              </button>
+            </div>
+            <button type="button" class="btn btn-slideshow" id="startSlideshowBtn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              <span>Slideshow</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Gallery Cards rendered cleanly in HTML for instant display & SEO/a11y -->
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Photo 1: Hero Evening Portrait -->
+          <figure class="memory-card tilt-left reveal" data-lightbox-index="0" role="button" tabindex="0">
+            <span class="washi-tape tape-champagne" aria-hidden="true"></span>
+            <span class="film-frame-num" aria-hidden="true">FRAME 01</span>
+            <div class="memory-img-wrap">
+              <img src="assets/photos/photo-05.jpg" alt="Potret malam hangat Sechan dan Tiara" style="object-position: center 20%;" loading="lazy" />
+            </div>
+            <figcaption class="memory-caption">
+              <span class="memory-hand">Favorite night, favorite person ✨</span>
+              <span class="memory-meta">Potret Favorit • 01</span>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 2: Photobooth Golden Mirror -->
+          <figure class="memory-card tilt-right reveal delay-1" data-lightbox-index="1" role="button" tabindex="0">
+            <span class="washi-tape tape-rose" aria-hidden="true"></span>
+            <span class="film-frame-num" aria-hidden="true">FRAME 02</span>
+            <div class="memory-img-wrap">
+              <img src="assets/photos/photo-06.jpg" alt="Sechan merangkul Tiara di cermin photobooth" style="object-position: center 54%;" loading="lazy" />
+            </div>
+            <figcaption class="memory-caption">
+              <span class="memory-hand">Abis photobooth, senyumnya nggak luntur</span>
+              <span class="memory-meta">Photobooth Date • 02</span>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 3: Heart Cutout Keepsake -->
+          <figure class="memory-card tilt-slight-left card-artprint reveal delay-2" data-lightbox-index="2" role="button" tabindex="0">
+            <span class="washi-tape tape-linen" aria-hidden="true"></span>
+            <span class="film-frame-num" aria-hidden="true">FRAME 03</span>
+            <div class="memory-img-wrap">
+              <img src="assets/photos/photo-01.jpg" alt="Potret Sechan dan Tiara dalam bingkai hati kertas" style="object-position: center 50%;" loading="lazy" />
+            </div>
+            <figcaption class="memory-caption">
+              <span class="memory-hand">Dua senyum dalam satu hati ♥</span>
+              <span class="memory-meta">Keepsake • 03</span>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 4: Matching Black & Denim Mirror -->
+          <figure class="memory-card tilt-slight-right reveal" data-lightbox-index="3" role="button" tabindex="0">
+            <span class="washi-tape tape-champagne" aria-hidden="true"></span>
+            <span class="film-frame-num" aria-hidden="true">FRAME 04</span>
+            <div class="memory-img-wrap">
+              <img src="assets/photos/photo-03.jpg" alt="Mirror selfie Sechan dan Tiara berbusana hitam dan denim" style="object-position: center 48%;" loading="lazy" />
+            </div>
+            <figcaption class="memory-caption">
+              <span class="memory-hand">Partner jalan &amp; mirror selfie wajib</span>
+              <span class="memory-meta">Weekend Date • 04</span>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 5: Playful Polka Dot Selfie -->
+          <figure class="memory-card tilt-left reveal delay-1" data-lightbox-index="4" role="button" tabindex="0">
+            <span class="washi-tape tape-rose" aria-hidden="true"></span>
+            <span class="film-frame-num" aria-hidden="true">FRAME 05</span>
+            <div class="memory-img-wrap">
+              <img src="assets/photos/photo-04.jpg" alt="Selfie ekspresi lucu Sechan dan Tiara" style="object-position: center 28%;" loading="lazy" />
+            </div>
+            <figcaption class="memory-caption">
+              <span class="memory-hand">Mode paling nyaman: jadi diri sendiri</span>
+              <span class="memory-meta">Candid Lucu • 05</span>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 6: Cute Pink Polaroid Stickers -->
+          <figure class="memory-card tilt-right card-artprint reveal delay-2" data-lightbox-index="5" role="button" tabindex="0">
+            <span class="washi-tape tape-champagne" aria-hidden="true"></span>
+            <span class="film-frame-num" aria-hidden="true">FRAME 06</span>
+            <div class="memory-img-wrap">
+              <img src="assets/photos/photo-02.jpg" alt="Polaroid stiker lucu Sechan dan Tiara" style="object-position: center 48%;" loading="lazy" />
+            </div>
+            <figcaption class="memory-caption">
+              <span class="memory-hand">Manis, hangat, &amp; selalu bikin kangen</span>
+              <span class="memory-meta">Mini Polaroid • 06</span>
+            </figcaption>
+          </figure>
+
+          <!-- Photo 7: AI Edit SMA Uniform (Bonus Keepsake) -->
+          <figure class="memory-card tilt-slight-left reveal" data-lightbox-index="6" role="button" tabindex="0">
+            <span class="washi-tape tape-linen" aria-hidden="true"></span>
+            <span class="film-frame-num" aria-hidden="true">FRAME 07</span>
+            <div class="memory-img-wrap">
+              <img src="assets/photos/photo-07.jpg" alt="Foto edit AI Sechan dan Tiara berseragam putih abu-abu" style="object-position: center 42%;" loading="lazy" />
+            </div>
+            <figcaption class="memory-caption">
+              <span class="memory-hand">Versi SMA kita (kalau satu sekolah) 😄</span>
+              <span class="memory-meta">Bonus Edit AI • 07</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: SURAT CINTA DALAM AMPLOP INTERAKTIF
+         ============================================================ -->
+    <section class="letter-section section-dark" id="surat-cinta">
+      <div class="letter-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker kicker-gold">Pesan Dari Hati</span>
+          <h2 class="section-title title-light">Surat Untuk <em>3 Tahun</em> Kita</h2>
+          <p class="section-subtitle subtitle-light">
+            Ada banyak rasa syukur yang kadang tak cukup hanya diucapkan sepintas. Klik amplop di bawah ini untuk membukanya.
+          </p>
+        </div>
+
+        <div class="envelope-stage reveal delay-1" id="envelopeStage">
+          <!-- Closed Interactive Wax-Sealed Envelope -->
+          <div class="envelope-wrapper" id="envelopeWrapper">
+            <button type="button" class="envelope-box" id="envelopeBtn" aria-expanded="false" aria-controls="letterPaper">
+              <span class="env-back"></span>
+              <span class="env-letter-peek">
+                <span class="peek-line short"></span>
+                <span class="peek-line"></span>
+                <span class="peek-line"></span>
+              </span>
+              <span class="env-flap"></span>
+              <span class="env-front-left"></span>
+              <span class="env-front-right"></span>
+              <span class="env-front-bottom"></span>
+
+              <!-- Realistic Wax Seal -->
+              <span class="wax-seal" aria-hidden="true">
+                <span class="wax-ring"></span>
+                <span class="wax-monogram">S&amp;T</span>
+              </span>
+
+              <span class="env-address">
+                <span class="env-to">Untuk Tiara &amp; Kita Berdua</span>
+                <span class="env-date">17 Desember 2026 • Tahun ke-3</span>
+              </span>
+            </button>
+            <p class="envelope-hint" id="envelopeHint">Ketuk segel lilin untuk membuka surat</p>
+          </div>
+
+          <!-- Revealed Stationery Love Letter -->
+          <article class="letter-paper" id="letterPaper" aria-hidden="true">
+            <div class="letter-border">
+              <div class="letter-head">
+                <span class="letter-stamp">ANNIVERSARY KE-3</span>
+                <span class="letter-date-top">17 Desember 2026</span>
+              </div>
+
+              <h3 class="letter-salutation">Happy 3rd Anniversary, sayangku cintaku — ade 💗</h3>
+
+              <div class="letter-body">
+                <p>
+                  Makasih ya ade, udah selalu sabar sama aku dan masih mau terus sama aku sampai genap <strong>3 tahun</strong> di tanggal <strong>17 Desember 2026</strong> ini. Kalau ditanya apa aku mau sama kamu terus, jawabanku selalu sama: mau banget. Karena setiap sama kamu, rasanya bahagia banget dan tenang banget — apalagi kalau lagi diusap-usap sama kamu. Aku bener-bener beruntung bisa ketemu kamu.
+                </p>
+                <p>
+                  Kita udah lewatin banyak hal bareng — mulai dari saling tukar cerita di malam hari karena luka yang sama, pernah jatuh dan sempat berpisah karena masalah, sampai akhirnya tetap pulang ke orang yang sama. Aku nggak mau kehilangan kamu, sayang, karena kalau nggak ada kamu rasanya sepi banget. Makasih ya sayang udah selalu milih aku dan apa-apa selalu ingetnya aku. Aku bakal gandeng kamu terus, dan aku tetap di sini buat kamu.
+                </p>
+                <p>
+                  Kamu semangat terus ya sayang, nggak boleh nyerah sama apa pun yang lagi kamu jalanin — kan ada aku. Kalau lagi capek, sedih, atau ada apa-apa, ngadu aja ke aku ya; aku bakal sebisa mungkin dengerin dan respon kamu dengan baik. Apa pun yang kamu butuhin tinggal bilang aja ke aku, aku bakal support kamu terus dari belakang. Aku percaya sama kamu, dan semoga rasa sayang kita nggak pernah hilang sampai kapan pun.
+                </p>
+                <p>
+                  Selamat merayakan <strong>3 tahun kebersamaan</strong> buat kita berdua, sayangku. <em>Thank you, love, for everything you've done for me.</em> Terima kasih sudah selalu pulang ke aku dan melewati semuanya berdua.
+                </p>
+              </div>
+
+              <div class="letter-footer">
+                <div class="letter-sign">
+                  <span class="sign-closing">I love you very much, love you more ade 💗</span>
+                  <span class="sign-name">Sechan — untuk Tiara ♥</span>
+                  <span class="sign-ps">P.S. Terima kasih sudah jadi 1.095+ hari paling tenang dan berarti dalam hidupku.</span>
+                </div>
+
+                <div class="letter-actions">
+                  <button type="button" class="btn btn-petal-letter" id="letterCelebrateBtn">
+                    Taburkan Kelopak ✦
+                  </button>
+                  <button type="button" class="btn btn-close-letter" id="closeEnvelopeBtn">
+                    Lipat Kembali
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       CINEMATIC EPILOGUE FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-monogram">S <span>♥</span> T</div>
+      <p class="footer-quote">
+        “Tiga tahun telah tertulis dengan indah. Masih banyak halaman kosong yang menunggu kita isi bersama.”
+      </p>
+      <div class="footer-dates">17 . 12 . 2023 &nbsp;—&nbsp; 17 . 12 . 2026 &nbsp;—&nbsp; Selamanya</div>
+      <p class="footer-credit">Dibuat khusus untuk Anniversary ke-3 Sechan &amp; Tiara</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       FLOATING CINEMATIC VINYL MUSIC PLAYER
+       ============================================================ -->
+  <aside class="music-dock" id="musicDock" aria-label="Pemutar musik latar">
+    <button type="button" class="vinyl-btn" id="musicPlayBtn" aria-label="Putar musik latar">
+      <span class="vinyl-disc" id="vinylDisc" aria-hidden="true">
+        <span class="vinyl-label"></span>
+      </span>
+      <span class="play-overlay" id="musicPlayIcon" aria-hidden="true">
+        <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+        <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+      </span>
+    </button>
+
+    <div class="music-info">
+      <div class="music-title-row">
+        <span class="music-title" id="musicTitle">Kita Lewati Berdua</span>
+        <span class="music-time" id="musicTime">0:00</span>
+      </div>
+      <span class="music-status" id="musicStatus">Overnight • Ketuk untuk putar</span>
+      <div class="music-progress-track" id="musicProgressTrack" role="slider" tabindex="0" aria-label="Posisi lagu" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="music-progress-fill" id="musicProgressFill"></div>
+      </div>
+    </div>
+
+    <div class="music-controls">
+      <label class="music-upload-btn" title="Ganti dengan file lagu MP3 lain dari perangkat" aria-label="Ganti lagu MP3 sendiri">
+        <input type="file" id="customAudioInput" accept="audio/*" hidden />
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </label>
+      <button type="button" class="music-mute-btn" id="musicMuteBtn" aria-label="Bisukan atau nyalakan suara" title="Suara">
+        <svg class="icon-vol-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        <svg class="icon-vol-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ============================================================
+       FULLSCREEN CINEMATIC LIGHTBOX + SLIDESHOW
+       ============================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Penampil foto kenangan" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-shell">
+      <div class="lightbox-topbar">
+        <span class="lightbox-counter" id="lightboxCounter">01 / 07</span>
+        <div class="lightbox-top-actions">
+          <button type="button" class="lb-pill-btn" id="lbSlideshowToggle">
+            <span id="lbSlideshowText">Putar Slideshow</span>
+          </button>
+          <button type="button" class="lb-icon-btn" id="lbCloseBtn" aria-label="Tutup galeri">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lb-nav prev" id="lbPrevBtn" aria-label="Foto sebelumnya">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+
+        <div class="lb-figure">
+          <img src="" alt="" id="lbImage" class="lb-image" />
+        </div>
+
+        <button type="button" class="lb-nav next" id="lbNextBtn" aria-label="Foto berikutnya">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+
+      <div class="lightbox-footer">
+        <p class="lb-caption-hand" id="lbCaptionHand"></p>
+        <p class="lb-caption-sub" id="lbCaptionSub"></p>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="js/music.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
